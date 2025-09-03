@@ -36,3 +36,45 @@
     transform: rotate(360deg);
   }
 }
+
+
+/* Styles généraux */
+.property-grid-page {
+  background-color: #F7F6F1;
+}
+
+.property-grid-content {
+  min-height: calc(100vh - 400px);
+}
+
+/* Cartes de propriétés */
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Barre de recherche */
+.property-search-inner {
+  border: 1px solid #E8E5DB;
+}
+
+/* Badges */
+.badge {
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .property-search-inner .col-md-3, 
+  .property-search-inner .col-md-6 {
+    margin-bottom: 15px;
+  }
+}
